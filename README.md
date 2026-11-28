@@ -100,7 +100,7 @@
 
 <div align="center">
 
-[![Explore public repositories](https://img.shields.io/badge/Explore_my_public_repositories-0369a1?style=for-the-badge&logo=github)](https://github.com/Anas-Arbay?tab=repositories)
+[![Explore public repositories](https://img.shields.io/badge/Explore_my_public_repositories-0369a1?style=for-the-badge&logo=github)](https://github.com/anasarbay-codes?tab=repositories)
 
 </div>
 
