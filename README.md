@@ -94,15 +94,98 @@
 </tr></table>
 </div>
 
-## 🚀 03 — Projects | Projets
 
-<!-- Individual public repository cards will be added once the exact repository URLs are supplied. -->
+## 🚀 03 — Featured Projects | Mes projets
 
 <div align="center">
 
-[![Explore public repositories](https://img.shields.io/badge/Explore_my_public_repositories-0369a1?style=for-the-badge&logo=github)](https://github.com/anasarbay-codes?tab=repositories)
+<table>
+<tr>
+<td width="50%" align="center">
+
+<h3>🎮 2048 Game</h3>
+
+<img src="https://skillicons.dev/icons?i=java&theme=dark" width="65"/>
+
+<p>Implementation of the classic 2048 puzzle game.</p>
+<p>Implémentation du jeu de réflexion 2048.</p>
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+
+<br/><br/>
+
+<a href="https://github.com/anasarbay-codes/jeu2048">
+<img src="https://img.shields.io/badge/View_Project-0077B5?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" align="center">
+
+<h3>⚙️ Mini Compiler</h3>
+
+<img src="https://skillicons.dev/icons?i=c&theme=dark" width="65"/>
+
+<p>Lexical and syntactic analysis using C.</p>
+<p>Analyse lexicale et syntaxique en langage C.</p>
+
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+
+<br/><br/>
+
+<a href="https://github.com/anasarbay-codes/Mini-Compiler-Lexical-Syntactic-Analyzer-C-">
+<img src="https://img.shields.io/badge/View_Project-0077B5?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+
+<h3>📅 AgendaLocal</h3>
+
+<img src="https://skillicons.dev/icons?i=ts&theme=dark" width="65"/>
+
+<p>Local agenda and organization project.</p>
+<p>Projet d'agenda et d'organisation locale.</p>
+
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+
+<br/><br/>
+
+<a href="https://github.com/anasarbay-codes/AgendaLocal">
+<img src="https://img.shields.io/badge/View_Project-0077B5?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" align="center">
+
+<h3>🏢 Real Estate Website</h3>
+
+<img src="https://skillicons.dev/icons?i=html&theme=dark" width="65"/>
+
+<p>Static website for Maysanne Building.</p>
+<p>Site web immobilier pour Maysanne Building.</p>
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+
+<br/><br/>
+
+<a href="https://github.com/anasarbay-codes/Site-Web-Immobiliere">
+<img src="https://img.shields.io/badge/View_Project-0077B5?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<a href="https://github.com/anasarbay-codes?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_All_Repositories-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
+
 
 
 ## 🐍 04 — Contribution snake
